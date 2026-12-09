@@ -1,0 +1,3 @@
+supplier_name,company_name,contact_person,phone,email,address,city,country,notes,status
+Horizon Hardware Supply,Horizon Hardware Ltd,Maya Lin,+1-555-0211,orders@horizonhardware.example,900 Industrial Pkwy,San Jose,United States,Primary electronics supplier (7 day lead time),active
+Pacific Packaging Co,Pacific Packaging Corp,David Reyes,+1-555-0244,sales@pacificpack.example,150 Harbor Blvd,Seattle,United States,Bulk carton vendor,active

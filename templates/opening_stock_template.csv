@@ -1,0 +1,4 @@
+sku,store_code,quantity,unit_cost,notes
+CEL-ELC-001,MAIN-01,45,85.00,Initial warehouse count
+CEL-ELC-002,MAIN-01,20,110.00,Initial warehouse count
+CEL-SUP-001,MAIN-01,80,28.50,Initial warehouse count

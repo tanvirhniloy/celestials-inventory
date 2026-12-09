@@ -1,0 +1,4 @@
+sku,barcode,name,category_name,brand,model,description,unit_of_measurement,purchase_price,selling_price,reorder_level,min_stock,max_stock,status
+CEL-ELC-001,890123456001,Nova Wireless Scanner,Electronics,Celestials Tech,NWS-200,Industrial 2D barcode scanner with USB-C dock,Unit,85.00,149.00,15,10,120,active
+CEL-ELC-002,890123456002,Aurora Thermal Printer,Electronics,Celestials Tech,ATP-80,80mm high-speed POS receipt and label printer,Unit,110.00,195.00,10,5,80,active
+CEL-SUP-001,890123456003,Heavy Duty Shipping Carton (Pack 50),Packaging,Celestials Pack,HD-50,Double-wall corrugated Kraft cartons,Pack,28.50,48.00,25,15,200,active

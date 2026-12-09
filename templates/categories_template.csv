@@ -1,0 +1,4 @@
+name,description,parent_category,status
+Electronics,Hardware devices scanners and POS equipment,,active
+Packaging,Cartons labels and fulfillment supplies,,active
+Barcode Scanners,Handheld and fixed wireless scanners,Electronics,active
